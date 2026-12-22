@@ -5,8 +5,8 @@
 <p align="center"><strong>AI/ML Engineer in the making · B.E. CSE (AI &amp; ML), Class of 2027</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/azrul-i-a1a6362b4/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/azrulkunnu71-dot?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://github.com/azrulkunnu71-dot?tab=overview">GitHub</a>
+  <a href="https://github.com/azrul005?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://github.com/azrul005?tab=overview">GitHub</a>
 </p>
 
 ## About me
@@ -41,10 +41,9 @@ I'm Azrul I, a Computer Science & Engineering (AI & ML) student at Arunai Engine
 | :--- | :--- |
 | **Civic AI** | AI-powered civic issue reporting for potholes and other infrastructure problems. |
 | **Natural Language to SQL Query Generator** | Converts plain-language questions into SQL using Python, Gemini and Streamlit. |
-| [**AI Email Classifier**](https://github.com/azrulkunnu71-dot/AI-Email-Classifier) | Python project exploring email classification and inference. |
-| [**School Website**](https://github.com/azrulkunnu71-dot/School_Project) | Multi-page website built with HTML, CSS and JavaScript. |
-| [**Weather Web App**](https://github.com/azrulkunnu71-dot/weather) | Browser-based weather application. |
-| [**YouTube Web Project**](https://github.com/azrulkunnu71-dot/youtube) | Front-end HTML practice project. |
+| [**AI Email Classifier**](https://github.com/azrul005/AI-Email-Classifier) | Python project exploring email classification and inference. |
+| [**School Website**](https://github.com/azrul005/School_Project) | Multi-page website built with HTML, CSS and JavaScript. |
+| [**Weather Web App**](https://github.com/azrul005/weather) | Browser-based weather application. |
 
 *The Civic AI and SQL Generator repositories are not yet published on this account.*
 
